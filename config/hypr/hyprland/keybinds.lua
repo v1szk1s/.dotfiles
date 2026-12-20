@@ -39,6 +39,7 @@ hl.bind(
 hl.bind("ALT + SHIFT + b", hl.dsp.exec_cmd("pkill qs || qs"))
 
 hl.bind("SUPER + b", hl.dsp.exec_cmd('foot -T "[float] Bluetooth"  -e bluetui'))
+hl.bind("SUPER + w", hl.dsp.exec_cmd('foot -T "[float] Bluetooth"  -e impala'))
 
 -- Lockscreen / displays
 -- hl.bind("", "XF86ScreenSaver", hl.dsp.exec_cmd("hyprlock"))

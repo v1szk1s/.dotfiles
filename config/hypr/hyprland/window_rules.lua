@@ -74,8 +74,7 @@ hl.window_rule({
 
 hl.window_rule({
 	match = {
-		class = "foot",
-		title = ".*[float].*",
+		title = ".*\\[float\\].*",
 	},
 	size = "monitor_w*0.8 monitor_h*0.8",
 	float = true,
