@@ -1,28 +1,27 @@
 * {
-    font-family: "0xProto Nerd Font";
-    /* font-weight: bold; */
-    font-size: 16px;
+  font-family: "0xProto Nerd Font";
+  /* font-weight: bold; */
+  font-size: 12px;
 }
 
 #submap {
-    background-color: #be5046;
-    color: white;
-    padding: 0 10px;
-    border-radius: 5px;
+  background-color: #be5046;
+  color: white;
+  padding: 0 10px;
+  border-radius: 5px;
 }
 
-
 window#waybar {
-    background: rgba(0, 0, 0, 0); /* fully transparent */
-    color: #ffffff; /* keep text visible */
-    border: none;
-    box-shadow: none;
-    padding: 0;
-    margin: 0;
+  background: rgba(0, 0, 0, 0); /* fully transparent */
+  color: #ffffff; /* keep text visible */
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
 }
 
 #window {
-    font-weight: normal;
+  font-weight: normal;
 }
 
 /* optional: remove module backgrounds if they have their own */
@@ -37,30 +36,96 @@ window#waybar {
 #bluetooth,
 #language,
 #cpu {
-    background: transparent;
-    border: none;
-    box-shadow: none;
-    padding: 0 7px;
-    font-weight: bold;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0 7px;
+  font-weight: bold;
 }
 
 #workspaces button {
-    padding: 0 5px;
-    margin: 0;
-    color: white;
+  padding: 0 5px;
+  margin: 0;
+  color: white;
 }
 #battery {
-    padding-right: 20px;
+  padding-right: 20px;
 }
 
 #workspaces button.active {
-    color: white;
+  color: white;
 }
 
 #custom-wireguard.connected {
-    color: #a6e3a1; /* Green */
+  color: #a6e3a1; /* Green */
 }
 #custom-wireguard.disconnected {
-    color: #f38ba8; /* Red */
+  color: #f38ba8; /* Red */
 }
 
+/* Workspace container */
+
+#workspaces {
+  background: rgba(30, 30, 46, 0.55);
+  border: 1px solid rgba(137, 180, 250, 0.18);
+  border-radius: 12px;
+  padding: 2px 4px;
+  margin: 1px 1px;
+}
+
+/* Individual workspace button */
+#workspaces button {
+  min-width: 26px;
+  padding: 2px 7px;
+  margin: 1px 1px;
+  border-radius: 8px;
+  color: #a6adc8;
+  background: transparent;
+  border: none;
+  font-weight: bold;
+  transition:
+    color 120ms ease,
+    background-color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+/* Inactive workspace with windows */
+#workspaces button {
+  color: #9399b2;
+}
+
+/* Empty persistent workspace */
+#workspaces button.empty {
+  color: #585b70;
+}
+
+/* Workspace visible on another monitor */
+#workspaces button.visible {
+  color: #89b4fa;
+  background: rgba(137, 180, 250, 0.1);
+}
+
+/* Active / focused workspace */
+#workspaces button.active {
+  color: #1e1e2e;
+  background: #89b4fa;
+  box-shadow: 0 0 8px rgba(137, 180, 250, 0.45);
+}
+
+/* Urgent workspace */
+#workspaces button.urgent {
+  color: #1e1e2e;
+  background: #f38ba8;
+  box-shadow: 0 0 8px rgba(243, 139, 168, 0.45);
+}
+
+/* Hover */
+#workspaces button:hover {
+  color: #cdd6f4;
+  background: rgba(137, 180, 250, 0.14);
+}
+
+#workspaces button.active:hover {
+  color: #1e1e2e;
+  background: #89b4fa;
+}

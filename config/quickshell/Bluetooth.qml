@@ -47,7 +47,7 @@ Item {
 
         refreshTimer.restart()
       } else {
-        root.exec(`${root.terminal} -e ${root.bluetoothTui}`)
+        root.exec(`foot -T "[float] Bluetooth" -e bluetui`)
       }
     }
   }

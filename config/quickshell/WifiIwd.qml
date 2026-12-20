@@ -114,7 +114,7 @@ Item {
 
     Process {
         id: openImpala
-        command: [root.terminal, "-e", "impala"]
+        command: [root.terminal, "-T", "[float] Wifi", "-e", "impala"]
     }
 }
 

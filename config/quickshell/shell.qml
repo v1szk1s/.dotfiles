@@ -125,7 +125,7 @@ ShellRoot {
           spacing: 9
 
 
-          Wifi {
+          WifiNetworkmanager {
             id: wifiWidget
           }
 

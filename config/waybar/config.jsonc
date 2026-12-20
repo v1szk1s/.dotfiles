@@ -243,16 +243,22 @@
 	"hyprland/workspaces": {
     "format": "{icon}",
     "format-icons": {
-      "urgent": "",
-      "active": "", // focused workspace on current monitor
-      "visible": "", // focused workspace on other monitors
-      "default": "",
-      "empty": "" // persistent (created by this plugin)
+        "active": "󰮯",
+        "visible": "󰊠",
+        "urgent": "󰀄",
+        "default": "󰧟",
+        "empty": "󰧟",
+        "persistent": "󰧟"
     },
     "on-scroll-up": "hyprctl dispatch split-cycleworkspaces -1",
     "on-scroll-down": "hyprctl dispatch split-cycleworkspaces +1",
-    "all-outputs": false // recommended
-  },// "hyprland/workspaces": {
+    "on-click": "activate",
+    "on-click-middle": "close",
+    "all-outputs": false,
+    "sort-by-number": true
+	},
+
+	// "hyprland/workspaces": {
 	// 	"format": "{icon}",
 	// 	"format-icons": {
 	// 		"active": "",
