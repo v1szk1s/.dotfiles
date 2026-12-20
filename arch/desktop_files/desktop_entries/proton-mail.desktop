@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Proton mail
+Comment=Proton mail
+Exec=/usr/bin/chromium "--user-data-dir=/home/mumu/.local/share/chromium-webapps/perplexity" "--app=https://mail.proton.me"
+Icon=/home/mumu/.local/share/icons/webapps/proton-mail.svg
+Terminal=false
+Categories=Network;
+StartupWMClass=mail.proton.me
+

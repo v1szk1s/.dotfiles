@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Perplexity
+Comment=Perplexity
+Exec=/usr/bin/chromium "--user-data-dir=/home/mumu/.local/share/chromium-webapps/perplexity" "--app=https://www.perplexity.ai"
+Icon=/home/mumu/.local/share/icons/webapps/perplexity.png
+Terminal=false
+Categories=Network;
+StartupWMClass=perplexity.com
+

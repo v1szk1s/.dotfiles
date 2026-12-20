@@ -1,5 +1,5 @@
 [Desktop Entry]
-Name=Image Viewer
+Name=Image Viewer (IMV)
 Exec=imv %F
 Icon=imv
 Type=Application

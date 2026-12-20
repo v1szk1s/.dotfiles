@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=GitLab
+Comment=GitLab
+Exec=/usr/bin/chromium "--user-data-dir=/home/mumu/.local/share/chromium-webapps/gitlab" "--app=https://gitlab.viszkis.hu"
+Icon=/home/mumu/.local/share/icons/webapps/gitlab.svg
+Terminal=false
+Categories=Network;
+StartupWMClass=gitlab.com
+

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Crunchyroll
+Comment=Crunchyroll
+Exec=/usr/bin/chromium "--user-data-dir=/home/mumu/.local/share/chromium-webapps/crunchyroll" "--app=https://www.crunchyroll.com"
+Icon=/home/mumu/.local/share/icons/webapps/crunchyroll.png
+Terminal=false
+Categories=Network;
+StartupWMClass=crunchyroll.com
+
